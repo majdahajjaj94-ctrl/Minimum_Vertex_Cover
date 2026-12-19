@@ -1,0 +1,29 @@
+"Algorithm","Run","Solution_Size","Execution_Time","Is_Valid","Status","Best_Objective_Bound"
+"Algorithme glouton",1,431,2.08117,"True","Completed",NA
+"Approximation à facteur 2",1,444,0.77967,"True","Completed",NA
+"Algorithme génétique (PyGAD)",1,431,4.868147,"True","Completed",NA
+"Algorithme génétique (PyGAD)",2,430,4.406069,"True","Completed",NA
+"Algorithme génétique (PyGAD)",3,430,4.194214,"True","Completed",NA
+"Algorithme génétique (PyGAD)",4,431,4.470239,"True","Completed",NA
+"Algorithme génétique (PyGAD)",5,430,4.220849,"True","Completed",NA
+"Algorithme génétique (DEAP)",1,430,2.997097,"True","Completed",NA
+"Algorithme génétique (DEAP)",2,430,3.764016,"True","Completed",NA
+"Algorithme génétique (DEAP)",3,430,3.011765,"True","Completed",NA
+"Algorithme génétique (DEAP)",4,430,3.492749,"True","Completed",NA
+"Algorithme génétique (DEAP)",5,430,3.418151,"True","Completed",NA
+"Recuit simulé",1,429,11.578377,"True","Completed",NA
+"Recuit simulé",2,430,11.153901,"True","Completed",NA
+"Recuit simulé",3,430,13.603797,"True","Completed",NA
+"Recuit simulé",4,430,14.195351,"True","Completed",NA
+"Recuit simulé",5,428,16.561608,"True","Completed",NA
+"Recherche tabou",1,426,16.739863,"True","Completed",NA
+"Recherche tabou",2,426,15.056286,"True","Completed",NA
+"Recherche tabou",3,426,15.599726,"True","Completed",NA
+"Recherche tabou",4,426,17.334859,"True","Completed",NA
+"Recherche tabou",5,426,17.310129,"True","Completed",NA
+"Optimisation par essaim particulaire",1,431,3.517734,"True","Completed",NA
+"Optimisation par essaim particulaire",2,431,3.191272,"True","Completed",NA
+"Optimisation par essaim particulaire",3,431,3.394121,"True","Completed",NA
+"Optimisation par essaim particulaire",4,431,3.000226,"True","Completed",NA
+"Optimisation par essaim particulaire",5,431,3.130517,"True","Completed",NA
+"Solveur exact CP-SAT (OR-Tools)",1,420,1.163185,"True","OPTIMAL",420

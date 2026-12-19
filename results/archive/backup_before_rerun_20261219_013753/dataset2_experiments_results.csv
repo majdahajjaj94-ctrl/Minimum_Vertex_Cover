@@ -1,0 +1,29 @@
+"Algorithm","Run","Solution_Size","Execution_Time","Is_Valid","Status","Best_Objective_Bound"
+"Algorithme glouton",1,26,0.000631300000350166,"True","Completed",NA
+"Approximation à facteur 2",1,38,0.000308200000290526,"True","Completed",NA
+"Algorithme génétique (PyGAD)",1,24,0.828675299999304,"True","Completed",NA
+"Algorithme génétique (PyGAD)",2,24,0.519510499999342,"True","Completed",NA
+"Algorithme génétique (PyGAD)",3,24,0.513440800000353,"True","Completed",NA
+"Algorithme génétique (PyGAD)",4,24,0.50694840000051,"True","Completed",NA
+"Algorithme génétique (PyGAD)",5,24,0.650519599999825,"True","Completed",NA
+"Algorithme génétique (DEAP)",1,24,0.403200699999616,"True","Completed",NA
+"Algorithme génétique (DEAP)",2,24,0.348783199999161,"True","Completed",NA
+"Algorithme génétique (DEAP)",3,24,0.32445480000024,"True","Completed",NA
+"Algorithme génétique (DEAP)",4,24,0.312153000000762,"True","Completed",NA
+"Algorithme génétique (DEAP)",5,24,0.333823800000573,"True","Completed",NA
+"Recuit simulé",1,26,0.157422000000224,"True","Completed",NA
+"Recuit simulé",2,26,0.147648799999843,"True","Completed",NA
+"Recuit simulé",3,26,0.151666599999771,"True","Completed",NA
+"Recuit simulé",4,26,0.150010599999405,"True","Completed",NA
+"Recuit simulé",5,26,0.141921299999922,"True","Completed",NA
+"Recherche tabou",1,24,0.139478099999906,"True","Completed",NA
+"Recherche tabou",2,24,0.134060800000043,"True","Completed",NA
+"Recherche tabou",3,24,0.130011600000216,"True","Completed",NA
+"Recherche tabou",4,24,0.132124799999474,"True","Completed",NA
+"Recherche tabou",5,24,0.138855799999874,"True","Completed",NA
+"Optimisation par essaim particulaire",1,25,0.140941000000566,"True","Completed",NA
+"Optimisation par essaim particulaire",2,25,0.121788399999787,"True","Completed",NA
+"Optimisation par essaim particulaire",3,25,0.181872899999689,"True","Completed",NA
+"Optimisation par essaim particulaire",4,25,0.117967299999691,"True","Completed",NA
+"Optimisation par essaim particulaire",5,25,0.114190700000108,"True","Completed",NA
+"Solveur exact CP-SAT (OR-Tools)",1,24,0.133857299999363,"True","OPTIMAL",24

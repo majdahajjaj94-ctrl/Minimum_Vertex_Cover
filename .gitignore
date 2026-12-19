@@ -1,0 +1,9 @@
+.RData
+.Rhistory
+.Rproj.user/
+desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
