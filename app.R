@@ -2,10 +2,11 @@
 # 1. IMPORTATION DES PACKAGES
 # ============================================================
 
-Sys.setenv(
-  RETICULATE_PYTHON = "C:/Program Files/Python314/python.exe"
-)
-
+if (Sys.info()[["sysname"]] == "Windows") {
+  Sys.setenv(
+    RETICULATE_PYTHON = "C:/Users/admin/AppData/Local/Programs/Python/PYTHON~1/python.exe"
+  )
+}
 library(shiny)
 library(ggplot2)
 library(DT)
